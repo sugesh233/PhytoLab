@@ -100,12 +100,6 @@ Apple, Blueberry, Cherry, Corn, Grape, Orange, Peach, Bell Pepper, Potato, Raspb
 
 ---
 
-## 🛡️ License
-
-This project is licensed under the MIT License.
-See `LICENSE` for more information.
-
----
 
 ## 👤 Author
 
